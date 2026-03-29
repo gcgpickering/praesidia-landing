@@ -369,7 +369,7 @@ export default function Home() {
             <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
               <div style={{ position: "relative" }}>
                 <GlowEffect mode="pulse" colors={["#2997FF", "#58a6ff", "#2997FF"]} blur="medium" scale={1.05} duration={4} className="!opacity-30" />
-                <a href="https://github.com/Willgunter/yhack2026/releases/download/v1.0.0/Praesidia-Setup-1.0.0.exe" style={{ ...B, position: "relative", background: "#2997FF", color: "#fff", padding: "12px 28px", borderRadius: 999, fontSize: 15, fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
+                <a href="https://github.com/Willgunter/yhack2026/releases/download/v1.0.0/Praesidia.Setup.1.0.0.exe" style={{ ...B, position: "relative", background: "#2997FF", color: "#fff", padding: "12px 28px", borderRadius: 999, fontSize: 15, fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
                   <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
                   Download for Windows
                 </a>
